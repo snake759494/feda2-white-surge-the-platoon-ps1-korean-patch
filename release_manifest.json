@@ -1,17 +1,17 @@
 {
- "version": "v1.4",
- "date": "2026-11-24",
+ "version": "v1.5",
+ "date": "2026-12-01",
  "game": "FEDA 2 - White Surge the Platoon (Japan) / SLPS-00723 / PS1 (CD, BIN/CUE 1트랙)",
- "asset": "FEDA2_White_Surge_the_Platoon_PS1_KO_v1.4.xdelta",
- "asset_size": 1578555,
- "asset_sha256": "20eddc848a3d5e975fec67e6d412e81f4ff2ba7eb6c87d64d9068848001ea9d8",
+ "asset": "FEDA2_White_Surge_the_Platoon_PS1_KO_v1.5.xdelta",
+ "asset_size": 1578503,
+ "asset_sha256": "f22b5373c68fd466f60bf8956d5775e7eb7a0a962601124e6dcbda277c33e5c6",
  "xdelta_options": "xdelta3 -e -f -s (압축 옵션 지정 없음)",
  "source_bin_size": 749227248,
  "source_bin_md5": "ba534cd2e7acaabbfbe5ec917110001e",
  "source_bin_sha1": "d0cfd504823cb0ec347a15a9640b802cc573e02e",
  "source_bin_sha256": "c5028c3150e05c37dc36f55903936f79dc193180f18442407a5380ad42a878fc",
  "output_bin_size": 749227248,
- "output_bin_md5": "be212e6b46d4f31b42f86d43135eb47a",
- "output_bin_sha1": "df3f151fd0eaab0d7aa9175b7b662d45f57bac63",
- "output_bin_sha256": "b4abd48e4db05af9078233dc7009c90e008f0785c3cf5befb0aba1f56e8dfaed"
+ "output_bin_md5": "4af54d302e430aab41a57e88401c17ec",
+ "output_bin_sha1": "35c801f8498a860335799a511efc67628e00ea52",
+ "output_bin_sha256": "5eaeb870f8bd4308d0ae06c54e51334b5e7d77dab90f843cea6bf6b659b5b636"
 }

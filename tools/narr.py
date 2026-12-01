@@ -121,7 +121,7 @@ def patch_one(d, t, mode, lines, boxes):
     LO = 0
     # 상자 글씨색: 원본 상자들 안 글씨에 가장 많이 쓰인 색(날짜를 다른 팔레트로 보여 주는 화면 대비)
     r = np.concatenate([orig[y0:y1, x0:x1].ravel() for (x0, y0, x1, y1), _ in boxes] or [np.zeros(0, np.uint8)])
-    r = r[r != P.bg]
+    r = r[(r != P.bg) & (P.lum[r] > 128)]
     white = int(np.bincount(r).argmax()) if r.size else P.white
     for (x0, y0, x1, y1), ln in boxes:
         pix[y0:y1, x0:x1] = P.bg
